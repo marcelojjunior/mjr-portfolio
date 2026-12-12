@@ -29,3 +29,13 @@ dist-ssr
 # astro
 .astro/
 dist/
+
+# === Agents ===
+# Machine-local agent state. The rest of .claude/ (the Spec Kit, copywriting and
+# humanizer skills) IS versioned on purpose: every clone gets the process.
+.claude/settings.local.json
+
+# === Spec Kit ===
+# .specify/ has its own .gitignore (maintained by the CLI). The extension
+# catalog cache is a download, not state:
+.specify/extensions/.cache/

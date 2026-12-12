@@ -29,7 +29,7 @@ src/
 
 ## Contributing to this repo (including with an AI agent)
 
-Rules live in `CLAUDE.md` at the root and in `src/content/`, `src/components/` and `src/pages/`.
+Rules live in `AGENTS.md` at the root (summarised in `CLAUDE.md`), in `.specify/memory/constitution.md`, and in `src/content/` and `src/components/`.
 Domain vocabulary is in `CONTEXT.md`; architectural decisions are in `docs/adr/`.
 
 All project artefacts are written in English. Portuguese appears only in visitor-facing content.
