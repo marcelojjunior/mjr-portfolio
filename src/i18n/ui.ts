@@ -17,7 +17,7 @@ export const ui = {
     'hero.headlineAccent': 'Marcelo Junior',
     'hero.headlineAfter': '',
     'hero.lede':
-      'Engenheiro de Software. Moro em São Paulo, atualmente trabalho na Soulloop, e há cinco anos construo sistemas, sites e aplicativos.',
+      'Engenheiro de Software. Moro em São Paulo, atualmente trabalho na Veste S/A, e há cinco anos construo sistemas, sites e aplicativos.',
     'hero.primary': 'Entrar em contato',
     'hero.secondary': 'Ver projetos',
 
@@ -90,7 +90,7 @@ export const ui = {
     'hero.headlineAccent': 'Marcelo Junior',
     'hero.headlineAfter': '',
     'hero.lede':
-      'Software Engineer. I live in São Paulo, currently work at Soulloop, and have spent five years building systems, websites and apps.',
+      'Software Engineer. I live in São Paulo, currently work at Veste S/A, and have spent five years building systems, websites and apps.',
     'hero.primary': 'Get in touch',
     'hero.secondary': 'See the projects',
 
