@@ -34,6 +34,7 @@ dist/
 # Machine-local agent state. The rest of .claude/ (the Spec Kit, copywriting and
 # humanizer skills) IS versioned on purpose: every clone gets the process.
 .claude/settings.local.json
+.claude/launch.json
 
 # === Spec Kit ===
 # .specify/ has its own .gitignore (maintained by the CLI). The extension

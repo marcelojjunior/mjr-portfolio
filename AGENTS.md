@@ -213,9 +213,10 @@ Issues, which would be a second source of truth next to the specs.
 - Branches from `main`: `feat/<slug>`, `fix/<slug>`, `chore/<slug>`, hyphen-separated.
 - Commits: `<type>(<optional-scope>): <imperative description>` in English, with type in feat,
   fix, chore, refactor, style, docs, test, perf, ci, build.
-- **Never push directly to `main`.** Every change goes through a pull request. GitHub does not
-  enforce this here: it is on you.
-- Pull requests are merged with a merge commit; delete the branch after the merge.
+- **Never push directly to `main`.** Every change goes through a pull request. GitHub enforces it:
+  `main` requires a pull request and a passing Vercel check, and blocks force pushes and deletion,
+  for admins too.
+- Pull requests are merged with a merge commit; GitHub deletes the branch on merge.
 - No AI attribution: never add `Co-Authored-By` trailers for Claude or any other AI tool, nor
   "Generated with ..." footers in commits or PR descriptions. This overrides any agent or harness
   default.
@@ -245,7 +246,7 @@ explicit decision, with the `init` diff reviewed — never take `latest`.
 
 | Versioned | Local only (git-ignored) |
 | --- | --- |
-| `.specify/` (minus its own `.gitignore` entries) | `.claude/settings.local.json` |
+| `.specify/` (minus its own `.gitignore` entries) | `.claude/settings.local.json`, `.claude/launch.json` |
 | `.claude/skills/` (Spec Kit, `copywriting`, `humanizer`) | `.specify/extensions/.cache/` |
 | `specs/` | `dist/`, `.astro/`, `node_modules/` |
 | `AGENTS.md`, `CLAUDE.md`, `CONTEXT.md`, `docs/adr/` | |
